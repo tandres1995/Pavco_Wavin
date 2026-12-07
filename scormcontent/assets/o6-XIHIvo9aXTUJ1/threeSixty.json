@@ -1,0 +1,72 @@
+{
+  "version": "3.118.37034.0",
+  "course_id": "6fRHkJucn4l",
+  "title": "Ejercicio de Repaso",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6ECTZUkQes1",
+      "title": "Intro Slide",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6dt0LZC9AI9",
+      "title": "Intro Slide",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5xsCwwLHTe1",
+      "title": "Intro Slide",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6DsWBlE2Y4b",
+      "title": "Intro Slide",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "6eteDmRsayv",
+      "title": "Intro Slide",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5qtzVOYpuZv",
+      "title": "Intro Slide",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6bgKo7boaMD",
+      "title": "Intro Slide",
+      "scene_index": "1.7"
+    },
+    {
+      "id": "6noULFO9CK9",
+      "title": "Intro Slide",
+      "scene_index": "1.8"
+    },
+    {
+      "id": "5V2Cd9qAzqU",
+      "title": "Intro Slide",
+      "scene_index": "1.9"
+    },
+    {
+      "id": "5jOxUiriplK",
+      "title": "Intro Slide",
+      "scene_index": "1.10"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1300,
+    "height": 665
+  },
+  "stage": {
+    "width": 1280,
+    "height": 570
+  }
+}
